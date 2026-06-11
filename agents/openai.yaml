@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Clean Skills"
+  short_description: "Diseño web limpio, premium y fluido"
+  default_prompt: "Use $web-clean-skills to build a clean premium Next.js landing with a fluid glass header."
